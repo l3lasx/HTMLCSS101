@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา - Pizza Palace</title>
+    <meta name="description" content="ติดต่อ Pizza Palace สำหรับการสั่งพิซซ่า ข้อมูลร้าน และข้อเสนอแนะ">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="logo">
+                    🍕 Pizza Palace
+                </div>
+                <nav class="nav" id="nav">
+                    <a href="index.html" class="nav__item">หน้าแรก</a>
+                    <a href="menu.html" class="nav__item">เมนู</a>
+                    <a href="contact.html" class="nav__item nav__item--active">ติดต่อ</a>
+                </nav>
+                <div class="nav-toggle" id="navToggle">
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Contact Hero Section -->
+        <section class="section">
+            <div class="container">
+                <h1 class="section__title">ติดต่อเรา</h1>
+                <p class="text-center mb-xl">เรายินดีรับฟังความคิดเห็นและข้อเสนอแนะจากคุณ</p>
+                
+                <!-- Contact Grid -->
+                <div class="grid grid--2-cols contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <h2 class="mb-lg">ข้อมูลติดต่อ</h2>
+                        
+                        <div class="contact-item mb-md">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h3>ที่อยู่</h3>
+                                <p>123 ถนนสุขุมวิท แขวงคลองเตย<br>เขตคลองเตย กรุงเทพฯ 10110</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item mb-md">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h3>โทรศัพท์</h3>
+                                <p>02-123-4567<br>089-123-4567 (มือถือ)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item mb-md">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-details">
+                                <h3>อีเมล</h3>
+                                <p>info@pizzapalace.com<br>order@pizzapalace.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item mb-md">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-details">
+                                <h3>เวลาเปิด-ปิด</h3>
+                                <p>จันทร์ - ศุกร์: 11:00 - 22:00<br>
+                                เสาร์ - อาทิตย์: 10:00 - 23:00<br>
+                                วันหยุดนักขัตฤกษ์: 12:00 - 21:00</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Map Placeholder -->
+                        <div class="map-container">
+                            <svg width="100%" height="250" viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="400" height="250" fill="#E8F5E8"/>
+                                <!-- Streets -->
+                                <line x1="0" y1="100" x2="400" y2="100" stroke="#CCCCCC" stroke-width="3"/>
+                                <line x1="0" y1="150" x2="400" y2="150" stroke="#CCCCCC" stroke-width="3"/>
+                                <line x1="150" y1="0" x2="150" y2="250" stroke="#CCCCCC" stroke-width="3"/>
+                                <line x1="250" y1="0" x2="250" y2="250" stroke="#CCCCCC" stroke-width="3"/>
+                                
+                                <!-- Buildings -->
+                                <rect x="160" y="110" width="80" height="35" fill="#DDDDDD" stroke="#BBBBBB"/>
+                                <rect x="260" y="110" width="60" height="35" fill="#DDDDDD" stroke="#BBBBBB"/>
+                                <rect x="160" y="60" width="80" height="35" fill="#DDDDDD" stroke="#BBBBBB"/>
+                                
+                                <!-- Pizza Palace Building -->
+                                <rect x="180" y="110" width="40" height="35" fill="#FF6B35" stroke="#D32F2F" stroke-width="2"/>
+                                <text x="200" y="130" text-anchor="middle" fill="white" font-size="10" font-weight="bold">🍕</text>
+                                
+                                <!-- Location Pin -->
+                                <circle cx="200" cy="125" r="8" fill="#D32F2F"/>
+                                <circle cx="200" cy="125" r="4" fill="white"/>
+                                
+                                <!-- Street Labels -->
+                                <text x="10" y="95" fill="#666" font-size="12">ถนนสุขุมวิท</text>
+                                <text x="10" y="145" fill="#666" font-size="12">ถนนเพชรบุรี</text>
+                                <text x="155" y="20" fill="#666" font-size="12" transform="rotate(90 155 20)">ซอย 21</text>
+                                
+                                <!-- Compass -->
+                                <g transform="translate(350, 30)">
+                                    <circle cx="0" cy="0" r="20" fill="white" stroke="#666" stroke-width="1"/>
+                                    <line x1="0" y1="-15" x2="0" y2="15" stroke="#666" stroke-width="1"/>
+                                    <line x1="-15" y1="0" x2="15" y2="0" stroke="#666" stroke-width="1"/>
+                                    <text x="0" y="-25" text-anchor="middle" fill="#666" font-size="10">N</text>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <h2 class="mb-lg">ส่งข้อความถึงเรา</h2>
+                        
+                        <form class="form" id="contactForm">
+                            <div class="form__group">
+                                <label for="name" class="form__label">ชื่อ-นามสกุล *</label>
+                                <input type="text" id="name" name="name" class="form__input" required>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="email" class="form__label">อีเมล *</label>
+                                <input type="email" id="email" name="email" class="form__input" required>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="phone" class="form__label">เบอร์โทรศัพท์</label>
+                                <input type="tel" id="phone" name="phone" class="form__input">
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="subject" class="form__label">หัวข้อ *</label>
+                                <select id="subject" name="subject" class="form__input" required>
+                                    <option value="">เลือกหัวข้อ</option>
+                                    <option value="order">สั่งพิซซ่า</option>
+                                    <option value="complaint">ร้องเรียน</option>
+                                    <option value="suggestion">ข้อเสนอแนะ</option>
+                                    <option value="partnership">ความร่วมมือ</option>
+                                    <option value="other">อื่นๆ</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="message" class="form__label">ข้อความ *</label>
+                                <textarea id="message" name="message" class="form__textarea" rows="5" required placeholder="กรุณาระบุรายละเอียด..."></textarea>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label class="form__checkbox">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span class="form__checkmark"></span>
+                                    ต้องการรับข่าวสารและโปรโมชั่นจาก Pizza Palace
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--full-width">ส่งข้อความ</button>
+                        </form>
+                        
+                        <!-- Success Message -->
+                        <div id="successMessage" class="success-message" style="display: none;">
+                            <div class="success-icon">✅</div>
+                            <h3>ส่งข้อความสำเร็จ!</h3>
+                            <p>ขอบคุณที่ติดต่อเรา เราจะตอบกลับภายใน 24 ชั่วโมง</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Contact Section -->
+                <div class="quick-contact mt-xl">
+                    <h2 class="text-center mb-lg">ติดต่อด่วน</h2>
+                    <div class="grid grid--3-cols">
+                        <div class="quick-contact-item text-center">
+                            <div class="quick-contact-icon">📞</div>
+                            <h3>โทรสั่งพิซซ่า</h3>
+                            <p>02-123-4567</p>
+                            <a href="tel:021234567" class="btn btn--secondary">โทรเลย</a>
+                        </div>
+                        
+                        <div class="quick-contact-item text-center">
+                            <div class="quick-contact-icon">💬</div>
+                            <h3>แชทออนไลน์</h3>
+                            <p>Line: @pizzapalace</p>
+                            <a href="#" class="btn btn--secondary">แชทเลย</a>
+                        </div>
+                        
+                        <div class="quick-contact-item text-center">
+                            <div class="quick-contact-icon">🚚</div>
+                            <h3>สั่งออนไลน์</h3>
+                            <p>ส่งฟรี! เมื่อสั่งครบ 500 บาท</p>
+                            <a href="menu.html" class="btn btn--primary">สั่งเลย</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3>Pizza Palace</h3>
+                    <p>ร้านพิซซ่าอร่อยที่สุดในเมือง<br>เสิร์ฟความอร่อยทุกวัน</p>
+                </div>
+                <div class="footer__section">
+                    <h3>ติดต่อเรา</h3>
+                    <p>📍 123 ถนนสุขุมวิท กรุงเทพฯ 10110</p>
+                    <p>📞 02-123-4567</p>
+                    <p>✉️ info@pizzapalace.com</p>
+                </div>
+                <div class="footer__section">
+                    <h3>เวลาเปิด-ปิด</h3>
+                    <p>จันทร์ - ศุกร์: 11:00 - 22:00</p>
+                    <p>เสาร์ - อาทิตย์: 10:00 - 23:00</p>
+                    <p>วันหยุดนักขัตฤกษ์: 12:00 - 21:00</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Pizza Palace. สงวนลิขสิทธิ์.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile navigation toggle functionality
+        const navToggle = document.getElementById('navToggle');
+        const nav = document.getElementById('nav');
+        
+        navToggle.addEventListener('click', function() {
+            nav.classList.toggle('nav--open');
+        });
+        
+        // Close navigation when clicking on a link
+        const navItems = document.querySelectorAll('.nav__item');
+        navItems.forEach(item => {
+            item.addEventListener('click', function() {
+                nav.classList.remove('nav--open');
+            });
+        });
+        
+        // Contact form functionality
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simple form validation
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value.trim();
+            
+            if (!name || !email || !subject || !message) {
+                alert('กรุณากรอกข้อมูลที่จำเป็นให้ครบถ้วน');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('กรุณากรอกอีเมลให้ถูกต้อง');
+                return;
+            }
+            
+            // Simulate form submission
+            setTimeout(() => {
+                contactForm.style.display = 'none';
+                successMessage.style.display = 'block';
+                
+                // Reset form after 5 seconds
+                setTimeout(() => {
+                    contactForm.reset();
+                    contactForm.style.display = 'block';
+                    successMessage.style.display = 'none';
+                }, 5000);
+            }, 1000);
+        });
+        
+        // Add animation to contact items
+        const contactItems = document.querySelectorAll('.contact-item, .quick-contact-item');
+        contactItems.forEach((item, index) => {
+            item.style.animationDelay = `${index * 0.1}s`;
+            item.classList.add('fade-in');
+        });
+    </script>
+
+    <style>
+        /* Additional styles for contact page */
+        .contact-grid {
+            gap: var(--spacing-xl);
+            align-items: start;
+        }
+        
+        .contact-info {
+            background: var(--light-gray);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--spacing-md);
+        }
+        
+        .contact-icon {
+            font-size: 2rem;
+            min-width: 3rem;
+            text-align: center;
+        }
+        
+        .contact-details h3 {
+            margin-bottom: var(--spacing-xs);
+            color: var(--primary-red);
+        }
+        
+        .contact-details p {
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .map-container {
+            margin-top: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-form-container {
+            background: white;
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .success-message {
+            text-align: center;
+            padding: var(--spacing-lg);
+            background: #E8F5E8;
+            border-radius: var(--border-radius);
+            border: 2px solid #4CAF50;
+        }
+        
+        .success-icon {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .success-message h3 {
+            color: #2E7D32;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .quick-contact {
+            background: var(--light-gray);
+            padding: var(--spacing-xl);
+            border-radius: var(--border-radius);
+        }
+        
+        .quick-contact-item {
+            padding: var(--spacing-lg);
+            background: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .quick-contact-item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .quick-contact-icon {
+            font-size: 3rem;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .quick-contact-item h3 {
+            margin-bottom: var(--spacing-sm);
+            color: var(--primary-red);
+        }
+        
+        .quick-contact-item p {
+            margin-bottom: var(--spacing-md);
+            color: var(--text-gray);
+        }
+        
+        @media (max-width: 767px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-lg);
+            }
+            
+            .contact-info,
+            .contact-form-container {
+                padding: var(--spacing-md);
+            }
+            
+            .quick-contact {
+                padding: var(--spacing-lg);
+            }
+            
+            .grid--3-cols {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-md);
+            }
+        }
+    </style>
+</body>
+</html>
